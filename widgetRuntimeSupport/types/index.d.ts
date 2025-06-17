@@ -1,8 +1,11 @@
 
 /// <reference path="../../types/index.d.ts" />
 
-declare class TWEvent extends Function {
-    private _isThingworxEvent: true;
+declare const _isThingworxEvent: symbol;
+
+declare interface TWEvent {
+    (): void;
+    [_isThingworxEvent]: true;
 }
 
 
